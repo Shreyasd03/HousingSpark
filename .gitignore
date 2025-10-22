@@ -1,0 +1,116 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.so
+*.egg
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Virtual environments
+.venv/
+.venv311/
+env/
+venv/
+Scripts/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# -----------------------------
+# PySpark / Data Pipelines
+# -----------------------------
+# Spark local metadata
+derby.log
+metastore_db/
+spark-warehouse/
+logs/
+tmp/
+.cache/
+.hadoop/
+.hadoop/
+spark-events/
+checkpoint/
+events/
+hadoop_tmp/
+
+# PySpark output artifacts
+*.crc
+*.avro
+*.orc
+*.parquet
+*.snappy
+*.lz4
+*.deflate
+*.zip
+
+# Local data (don't commit your lakehouse)
+data/raw/
+data/bronze/
+data/silver/
+data/gold/
+data/predictions/
+data/models/
+!data/README.md  # allow a placeholder
+
+# Spark tables and metadata
+bronze.*
+silver.*
+*.table
+*.tbl
+
+# -----------------------------
+# System / Editor / OS files
+# -----------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*.iml
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# -----------------------------
+# Python packaging
+# -----------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+MANIFEST
+
+# -----------------------------
+# Environment / Credentials
+# -----------------------------
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.cfg
+*.ini
+*.yaml
+*.yml
+*.json
